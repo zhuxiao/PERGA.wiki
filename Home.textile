@@ -1,0 +1,8 @@
+Welcome to the *PERGA* wiki!
+
+*Release Notes:*
+
+* v0.5.02.11
+Sep 30, 2014
+	(1) Used a read buffer to speed up the computation while loading reads data;
+	(2) Modified the 'contig path' to have at most 100 path items.
